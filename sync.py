@@ -9,7 +9,7 @@ HOME, REPO = Path.home(), Path(__file__).parent
 GLOBAL = HOME / ".claude/agents"
 GAME = HOME / "projects/LeiDoCorreUE/.claude/agents"
 AGENTS = {
-    GLOBAL: ["domini", "artifex", "vulcanus", "velox", "argus", "pygmalion",
+    GLOBAL: ["ira-domini", "artifex", "vulcanus", "velox", "argus", "pygmalion",
              "numa", "cato", "agrippa", "janus", "peregrinus"],
     GAME: ["daedalus", "faber", "corvus", "lynx"],
 }

@@ -16,7 +16,7 @@ Cada IA tem a sua pasta, no caminho oficial dela.
 
 | Agente | Trabalho | Modelo | Esforço |
 |---|---|---|---|
-| [`domini`](.claude/agents/domini.md) | O mais forte: o problema que ninguém resolveu, a decisão difícil de desfazer | Opus 5.6 | max |
+| [`ira-domini`](.claude/agents/ira-domini.md) | "A ira do Senhor", o mais forte: o problema que ninguém resolveu, a decisão difícil de desfazer. Fala português misturado com latim | Opus 5.6 | max |
 | [`artifex`](.claude/agents/artifex.md) | Programação do dia a dia | Sonnet | high |
 | [`vulcanus`](.claude/agents/vulcanus.md) | Bug difícil, desempenho, trabalho arriscado | Sonnet | max |
 | [`velox`](.claude/agents/velox.md) | Tarefa repetitiva com receita pronta | Sonnet 5.5 | low |
@@ -59,6 +59,8 @@ cp agents/.claude/agents/*.md ~/.claude/agents/
 cp -r agents/.claude/skills/concilium ~/.claude/skills/
 ```
 
-O `concilium` usa Python 3 e o comando `claude` no terminal. Os agentes respondem à sessão principal em chinês clássico (文言) para gastar menos tokens; apague essa linha do arquivo se preferir outro idioma.
+O `concilium` usa Python 3 e o comando `claude` no terminal. Para falar direto com o mais forte: `claude --agent ira-domini`.
+
+Os outros agentes respondem à sessão principal em chinês clássico (文言) para gastar menos tokens; apague essa linha do arquivo se preferir outro idioma.
 
 `sync.py` é de uso próprio: traz para cá as mudanças feitas nos agentes da minha máquina.
