@@ -63,4 +63,4 @@ O `concilium` usa Python 3 e o comando `claude` no terminal. Para falar direto c
 
 Os outros agentes respondem à sessão principal em chinês clássico (文言) para gastar menos tokens; apague essa linha do arquivo se preferir outro idioma.
 
-`sync.py` é de uso próprio: traz para cá as mudanças feitas nos agentes da minha máquina.
+`python scripts/sync.py` (ou o duplo clique em `sync.bat`) faz essa instalação sozinho: instala o que falta e lista o que está diferente, sem sobrescrever. Com `--push`, o repositório vale sobre a máquina; com `--pull`, as mudanças da máquina vêm para o repositório. Os agentes do jogo só são instalados se existir `~/projects/LeiDoCorreUE`.
